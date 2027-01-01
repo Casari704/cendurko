@@ -18,6 +18,9 @@ Nezobrazuje se ti formulář? [Otevři ho v nové kartě]({{ f }}).
 
 - Závod je pro 40 závodníků. Dopsat se na místě jde, jen když zbude místo.
 - Soutěží se na dvouválcových cestovních endurech od 450 ccm. Výjimku lze domluvit, zejména ženám obvykle povolujeme jednoválce.
+- Závodit se může od 18 let.
+- Startovné se platí s přihláškou. Jeho výši zveřejníme před otevřením registrace.
+- Triko si objednáš a zaplatíš rovnou s přihláškou, dostaneš ho před startem. Vyrábíme je na zakázku, na místě jich bude jen pár kusů.
 - Než se přihlásíš, přečti si [pravidla](pravidla.html).
 
 Máš dotaz? Napiš na [{{ site.data.udaje.email }}](mailto:{{ site.data.udaje.email }}).

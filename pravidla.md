@@ -15,9 +15,10 @@ popis: Pravidla a podmínky účasti na závodu zručnosti Cendurko.
 9. Soutěžící se pohybuje na trati samostatně.
 10. Soutěž je pro dvouválcová cestovní endura s obsahem 450 ccm a výše. Lze domluvit výjimku, zejména ženám obvykle povolujeme jednoválce.
 11. O 1. až 3. místě rozhodují nejlepší časy. Další ceny se udělují podle kategorií níže.
-12. Registrace probíhá zde na webu a je omezená na 40 závodníků. Dopsání na akci je možné, ale z kapacitních důvodů ho nelze garantovat.
-13. Pravidla se mohou před akcí mírně změnit.
-14. Svou účastí závodník potvrzuje souhlas s pravidly a souhlasí s pořizováním a použitím fotografií pro dokumentační a propagační účely.
+12. Závodit se může od 18 let.
+13. Registrace probíhá zde na webu a je omezená na 40 závodníků. Dopsání na akci je možné, ale z kapacitních důvodů ho nelze garantovat.
+14. Pravidla se mohou před akcí mírně změnit.
+15. Svou účastí závodník potvrzuje souhlas s pravidly a souhlasí s pořizováním a použitím fotografií a videí pro dokumentační a propagační účely.
 
 ## Kategorie
 
