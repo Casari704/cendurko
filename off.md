@@ -13,3 +13,9 @@ Vyjížďka se jede v průběhu celého dne. Trasu si projeď, kdykoli se ti to 
 ## Navigace
 
 Doporučujeme si stáhnout offline mapy Moravskoslezského kraje (mapy.cz) nebo navigaci, která umí soubory GPX, třeba OsmAnd. Na baru bude QR kód s odkazem na mapy.cz a GPX pro navigaci.
+
+## CendurOFF
+
+Offroad trasy na další vyjížďky najdeš v naší mapě CendurOFF. Je to číslovaná síť tras pro cestovní endura v Česku, Polsku a na Slovensku. Prohlížet ji můžeš zdarma a bez přihlášení.
+
+<p><a class="stitek tlac" href="https://cenduroff.cz/">Otevřít CendurOFF</a></p>
