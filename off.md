@@ -2,7 +2,7 @@
 title: OFF trasa
 popis: Offroad vyjížďka v rámci srazu Cendurko.
 ---
-Doporučujeme jet ráno vyjížďku a odpoledne závod zručnosti.
+Vyjížďka se jede v průběhu celého dne. Trasu si projeď, kdykoli se ti to hodí, třeba zatímco ostatní závodí.
 
 - **Jeďte pouze ve směru trasy!** Je to pro vaše bezpečí. Cíl je na srazu.
 - Buďte ohleduplní vůči lidem na trase.
