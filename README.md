@@ -10,13 +10,17 @@ Web běží na GitHub Pages. Po uložení změny se sám přegeneruje, obvykle d
 
 | Co chceš změnit | Soubor |
 |---|---|
-| Ročník, termín, zprávu na úvodu, program, odkaz na registraci, e-mail | `_data/udaje.yml` |
+| Ročník, termín, zprávu na úvodu, program, počet míst, e-mail, odkazy na sítě a formulář | `_data/udaje.yml` |
 | Barvu dresu maskota (černo-oranžový nebo zelený) | `_data/udaje.yml`, řádek `dres` |
-| Partnery | `_data/partneri.yml` |
-| Fotky a videa | `_data/galerie.yml` |
-| Pravidla a ceny | `pravidla.md` |
-| Registraci, OFF trasu, mapu, výsledky | `registrace.md`, `off.md`, `mapa.md`, `vysledky.md` |
-| Vzhled | `css/style.css` |
+| Texty na úvodní stránce („Co tě čeká“) | `index.html` |
+| Pravidla, kategorie a ceny | `pravidla.md` |
+| Texty na stránkách Registrace, OFF trasa, Na místě | `registrace.md`, `off.md`, `mapa.md` |
+| Fotky a videa | `_data/galerie.yml`, obrázky do složky `img` |
+| Výsledky | `_data/vysledky.yml` |
+| Partnery | `_data/partneri.yml`, loga do složky `img` |
+| Barvy a vzhled | `css/style.css` |
+
+Pozor na uvozovky: v souborech `.yml` musí text zůstat mezi `"` a `"`, uvnitř používej české „takhle“. Odsazení mezerami neměň. Když uděláš chybu, web zůstane v poslední funkční verzi a v záložce Actions uvidíš červený křížek. Starší verzi najdeš u souboru pod tlačítkem History.
 
 Repozitář je veřejný. Nedávej sem hesla, telefony ani seznamy přihlášených.
 

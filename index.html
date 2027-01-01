@@ -6,7 +6,7 @@ uvod: true
 <div><h1>Závod pro cestovní endura</h1>
 <p class="velky">Motosraz a závod zručnosti zaměřený na techniku, kontrolu motorky a zábavu. {{ u.misto }}.</p>
 <p class="akce"><a class="stitek tlac" href="pravidla.html">Pravidla závodu</a><strong>{{ u.termin }}</strong></p></div>
-<div class="maskot"><img src="img/maskot-{{ u.dres }}.webp" width="800" height="963" alt="Maskot Cendurka, jezdec na oranžovém cestovním enduru"></div>
+<div class="maskot"><img src="img/maskot-{{ u.dres }}.webp" width="800" height="963" fetchpriority="high" alt="Maskot Cendurka, jezdec na oranžovém cestovním enduru"></div>
 </div></section>
 {% if u.aktualne != "" %}<section class="aktualne"><div class="sirka"><h2>Aktuálně</h2><p>{{ u.aktualne }}</p></div></section>{% endif %}
 <section class="sirka blok"><h2>Co tě čeká</h2><div class="karty">

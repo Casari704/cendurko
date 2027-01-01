@@ -19,6 +19,7 @@ registrace_odkaz: "https://docs.google.com/forms/d/e/1FAIpQLSdL0x0Ona0DEnFDtTzHF
 # Seznam zaplacených závodníků. Odkaz na zveřejněný list Google tabulky ve formátu CSV.
 # V tabulce smí být jen sloupce Číslo, Jméno, Motocykl. Tabulku s přihláškami nikdy nezveřejňovat.
 seznam_odkaz: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQEJfpIz-NCRFDaIIQDXRjL4qgdRSb3mng6svvXuHP_HYwR1moneWlqNenz6hf1WniO3gnuM0Lk8zeg/pub?output=csv"
+# Počet míst v závodě (ukazuje se v pravidlech, na registraci i u seznamu)
 kapacita: 40
 
 program_nadpis: "Program dne"

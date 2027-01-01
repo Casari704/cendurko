@@ -7,9 +7,9 @@ popis: "Registrace na Cendurko, závod zručnosti pro cestovní endura. Kdy se o
 
 <iframe class="prihlaska" src="{{ f | split: "?" | first }}?embedded=true" title="Přihláška na Cendurko">Načítám přihlášku…</iframe>
 
-Nezobrazuje se ti formulář? [Otevři ho v nové kartě]({{ f }}).
+Nezobrazuje se ti formulář? [Otevři ho v nové kartě]({{ f }}){:target="_blank" rel="noopener"}.
 
-- Závod je pro 40 závodníků. Dopsat se na místě jde, jen když zbude místo.
+- Závod je pro {{ site.data.udaje.kapacita }} závodníků. Dopsat se na místě jde, jen když zbude místo.
 - Soutěží se na dvouválcových cestovních endurech od 450 ccm. Výjimku lze domluvit, zejména ženám obvykle povolujeme jednoválce.
 - Závodit se může od 18 let.
 - Startovné se platí s přihláškou. Jeho výši zveřejníme před otevřením registrace.
