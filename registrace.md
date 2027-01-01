@@ -2,16 +2,22 @@
 title: Registrace
 popis: Registrace na závod zručnosti Cendurko.
 ---
-{% if site.data.udaje.registrace_odkaz != "" %}
-Registrace je otevřená. Míst je 40.
+{% assign f = site.data.udaje.registrace_odkaz %}{% if f != "" %}
+**Registrace je otevřená.** Vyplň přihlášku přímo tady na webu.
 
-<p><a class="stitek tlac" href="{{ site.data.udaje.registrace_odkaz }}">Přihlásit se</a></p>
+{% if f contains "docs.google.com/forms" %}<iframe class="prihlaska" src="{{ f | split: "?" | first }}?embedded=true" title="Přihláška na Cendurko">Načítám přihlášku…</iframe>
+
+Nezobrazuje se ti formulář? [Otevři ho v nové kartě]({{ f }}).
+{% else %}<p><a class="stitek tlac" href="{{ f }}">Přihlásit se</a></p>
+{% endif %}
 {% else %}
-**Registrace zatím není otevřená.** Otevíráme ji asi 3 měsíce před akcí a oznámíme to na [YouTube]({{ site.data.udaje.youtube }}) a [Facebooku]({{ site.data.udaje.facebook }}).
+**Registrace zatím není otevřená.** Jakmile ji spustíme, určitě se to dozvíš na našem [Facebooku]({{ site.data.udaje.facebook }}) a [YouTube]({{ site.data.udaje.youtube }}). Bývá to asi 3 měsíce před akcí.
+
+**Registrovat se budeš přímo tady.** Na této stránce se objeví přihláška, kterou vyplníš a odešleš rovnou na webu.
 {% endif %}
 
 - Závod je pro 40 závodníků. Dopsat se na místě jde, jen když zbude místo.
-- Soutěží se na dvouválcových cestovních endurech od 450 ccm. Výjimku lze domluvit.
+- Soutěží se na dvouválcových cestovních endurech od 450 ccm. Výjimku lze domluvit, zejména ženám obvykle povolujeme jednoválce.
 - Než se přihlásíš, přečti si [pravidla](pravidla.html).
 
 Máš dotaz? Napiš na [{{ site.data.udaje.email }}](mailto:{{ site.data.udaje.email }}).
