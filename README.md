@@ -28,4 +28,4 @@ Repozitář je veřejný. Nedávej sem hesla, telefony ani seznamy přihlášen�
 
 V Google formuláři zapni přijímání odpovědí. Zavírá se stejně. Na webu se nic nemění, formulář je na stránce Registrace pořád a sám ukáže, že je zavřený.
 
-Seznam zaplacených závodníků se načítá z Google tabulky „02-Registrace pro WEB“ (jen číslo, jméno, motocykl). Před otevřením smaž zkušební přihlášky. Tabulku s přihláškami nikdy nezveřejňuj, jsou v ní kontakty.
+Seznam zaplacených závodníků se načítá z Google tabulky „02-Registrace pro WEB“ (jen číslo, jméno, motocykl). Plní ji skript v tabulce „01-Cendurko 29 - Registrace“ (Rozšíření, Apps Script), ručně ji neupravuj. Před otevřením smaž zkušební přihlášky. Tabulku s přihláškami nikdy nezveřejňuj, jsou v ní kontakty.
