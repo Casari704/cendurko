@@ -14,10 +14,19 @@ popis: Pravidla a podmínky účasti na závodu zručnosti Cendurko.
 8. Každý soutěžící má 2 pokusy a počítá se jeho lepší čas.
 9. Soutěžící se pohybuje na trati samostatně.
 10. Soutěž je pro dvouválcová cestovní endura s obsahem 450 ccm a výše. Lze domluvit výjimku.
-11. Vyhrávají první 3 soutěžící s nejlepšími časy.
+11. O 1. až 3. místě rozhodují nejlepší časy. Další ceny se udělují podle kategorií níže.
 12. Registrace probíhá zde na webu a je omezená na 40 závodníků. Dopsání na akci je možné, ale z kapacitních důvodů ho nelze garantovat.
 13. Pravidla se mohou před akcí mírně změnit.
 14. Svou účastí závodník potvrzuje souhlas s pravidly a souhlasí s pořizováním a použitím fotografií pro dokumentační a propagační účely.
+
+## Kategorie
+
+| Kategorie | Kdo vyhrává |
+|---|---|
+| 1. až 3. místo | Tři nejlepší časy |
+| Nejlepší žena | Nejrychlejší závodnice |
+| Kamikaze | Nejlepší pád |
+| Slosovaný šťastlivec | Vylosovaný závodník, na čase nezáleží |
 
 ## Prohlášení závodníka
 
@@ -25,12 +34,14 @@ Závodník svou účastí stvrzuje, že se účastní akce na vlastní nebezpeč
 
 ## Ceny v roce 2025
 
+Ukázka z minulého ročníku. Ceny pro rok {{ site.data.udaje.rocnik }} doplníme.
+
 | Umístění | Cena |
 |---|---|
 | 1. místo | DJI Osmo 4 PRO a 128GB SD karta od Witzenmann Opava |
 | 2. místo | Balík od MTZ Mototechnika |
 | 3. místo | Balík od MTZ Mototechnika |
-| Slosováno | Enduroškola od Fly to Ride |
+| Slosovaný šťastlivec | Enduroškola od Fly to Ride |
 | Kamikaze | Balík od MTZ za nejlepší držkopád |
 
 A další balíčky od MTZ Mototechniky jako překvapení.
