@@ -1,0 +1,75 @@
+@font-face{font-family:Anton;src:url(../fonts/Anton-Regular.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:500;src:url(../fonts/Barlow-Medium.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:700;src:url(../fonts/Barlow-Bold.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Barlow;font-weight:800;src:url(../fonts/Barlow-ExtraBold.woff2) format("woff2");font-display:swap}
+:root{--o:#ED591A;--c:#111;--s:#EDEDED}
+*{box-sizing:border-box}
+html{scroll-padding-top:80px}
+body{margin:0;font:500 19px/1.55 Barlow,system-ui,sans-serif;color:var(--c);background:var(--s)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid #0A5FD6;outline-offset:3px}
+h1,h2,h3.stitek{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,88px);line-height:1.12}
+h2{font-size:clamp(34px,4.5vw,50px)}
+.sirka{max-width:1180px;margin:0 auto;padding-inline:clamp(20px,5vw,40px)}
+.preskocit{position:absolute;left:-999px}.preskocit:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:9}
+.stitek{display:inline-block;background:var(--o);color:var(--c);font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:26px;line-height:1.25;padding:7px 24px;text-decoration:none;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.stitek.bily{background:#fff;margin-left:-5px}
+.tlac{padding:12px 32px}.tlac:hover{background:#fff}.cerny{background:var(--c);color:#fff}.cerny:hover{color:var(--c)}
+.hlava{background:var(--c);color:#fff;position:sticky;top:0;z-index:5}
+.hlava .sirka{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;padding-block:12px}
+.logo{display:flex;text-decoration:none}
+nav{display:flex;gap:26px}
+nav a{font-weight:700;font-size:17px;text-decoration:none;padding:12px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--o)}
+.menu{display:none;font:800 17px Barlow,sans-serif;background:none;color:#fff;border:2px solid #fff;padding:0 16px;min-height:46px}
+.hero,.titul,.tmavy,footer{background:var(--c);color:#fff}
+.hero .sirka{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-block:48px 64px}
+.velky{font-size:22px;max-width:28em}
+.akce{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin:28px 0 0}
+.maskot{background:var(--s);padding:28px 13%;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%)}
+.aktualne{background:var(--o)}
+.aktualne .sirka{display:flex;gap:16px 48px;align-items:center;padding-block:28px}
+.aktualne h2{font-size:34px}.aktualne p{margin:0;font-weight:700;max-width:46em}
+.blok{padding-block:72px}
+.karty,.info,.alba,.videa{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:28px}
+.karty article{background:#fff;padding:clamp(24px,4vw,40px)}
+.karty .stitek{font-size:30px}
+.karty ul{padding-left:20px;font-weight:700;margin-bottom:0}
+.tmavy .sirka{padding-block:72px}
+.dva{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.program{margin:24px 0}.program div{display:flex;gap:24px;align-items:baseline;border-top:2px solid #3A3A3A;padding:14px 0}
+.program dt{font:400 32px/1.2 Anton,Impact,sans-serif;color:var(--o);width:96px;flex:none}.program dd{margin:0;font-weight:700;font-size:21px}
+.maly{font-size:16px;margin:10px 0 0}
+.pruh{background:var(--o)}.pruh .sirka{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-block:44px}
+.pruh p{margin:0;display:flex;flex-wrap:wrap;gap:12px}
+.info{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:32px}
+h3{font-size:23px;font-weight:800;margin:0}.info p{margin:6px 0 0}
+.titul .sirka{padding-block:40px 48px}.titul h1{font-size:clamp(44px,6vw,72px)}
+.clanek{padding-block:48px 72px}
+.clanek:not(.siroka)>*{max-width:44em}
+.clanek h2{margin:52px 0 16px;font-size:36px}.clanek>h2:first-child{margin-top:0}
+.clanek li{margin-bottom:8px}
+.clanek table{border-collapse:collapse;width:100%;background:#fff}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid #CFCFCF}th{background:var(--c);color:#fff}td:first-child{font-weight:800;white-space:nowrap}
+.vlozene{width:100%;height:min(75vh,680px);border:0;background:#fff}
+.rocnik+.rocnik{margin-top:64px}.clanek .rocnik h2{margin:0;font-size:50px}
+.alba,.videa{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));margin-top:20px}
+.alba a{background:#fff;text-decoration:none;display:flex;flex-direction:column;padding-bottom:16px}
+.alba img{aspect-ratio:4/3;object-fit:cover}.alba strong{font-size:21px;font-weight:800;padding:14px 18px 0}.alba span{padding:0 18px}.alba a:hover strong{text-decoration:underline}
+.videa iframe{width:100%;aspect-ratio:16/9;border:0;background:var(--c)}
+.partneri{background:#fff;padding:56px 0}.partneri h2{font-size:36px}
+.partneri ul{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px 40px}
+.partneri a{display:flex;align-items:center;justify-content:center;height:90px}.partneri img{max-height:90px;max-width:min(100%,200px);width:auto}
+footer .sirka{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px;padding-block:28px;font-size:17px}
+footer p{margin:0;display:flex;flex-wrap:wrap;gap:4px 24px}footer a{padding:8px 0}footer p:first-child{padding:8px 0}
+@media(max-width:900px){
+.menu{display:block}nav{display:none;flex-basis:100%;flex-direction:column;gap:0}.hlava .sirka{flex-wrap:wrap}
+.otevreno nav{display:flex}nav a{font-size:20px;padding:10px 0;border-bottom:1px solid #3A3A3A}
+.hero .sirka,.dva{grid-template-columns:1fr;gap:32px}.hero .sirka{padding-block:32px 48px}.maskot{max-width:420px;width:100%;margin:0 auto}
+.aktualne .sirka{display:block}.aktualne h2{margin-bottom:8px}
+.blok,.tmavy .sirka{padding-block:52px}.partneri ul{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:480px){body{font-size:18px}.logo .stitek{font-size:22px;padding:7px 18px}td:first-child{white-space:normal}}

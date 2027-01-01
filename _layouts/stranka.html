@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | Cendurko{% else %}Cendurko, závod pro cestovní endura{% endif %}</title>
+<meta name="description" content="{{ page.popis | default: site.description }}">
+<meta property="og:title" content="{{ page.title | default: 'Cendurko, závod pro cestovní endura' }}">
+<meta property="og:description" content="{{ page.popis | default: site.description }}">
+<meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/img/nahled.jpg">
+{% if site.zkusebni %}<meta name="robots" content="noindex">
+{% endif %}<meta name="theme-color" content="#111111">
+<link rel="icon" href="img/ikona.png">
+<link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="preskocit" href="#obsah">Přejít na obsah</a>
+{% assign odkazy = "pravidla:Pravidla,off:OFF trasa,registrace:Registrace,mapa:Na místě,galerie:Galerie,vysledky:Výsledky" | split: "," %}
+<header class="hlava"><div class="sirka">
+<a class="logo" href="./" aria-label="Cendurko, úvodní stránka"><span class="stitek">Cendurko</span><span class="stitek bily">{{ site.data.udaje.rocnik }}</span></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Hlavní">{% for o in odkazy %}{% assign c = o | split: ":" %}<a href="{{ c[0] }}.html"{% if page.name contains c[0] %} aria-current="page"{% endif %}>{{ c[1] }}</a>{% endfor %}</nav>
+</div></header>
+<main id="obsah">
+{% if page.uvod %}{{ content }}{% else %}
+<div class="titul"><div class="sirka"><h1>{{ page.title }}</h1></div></div>
+<div class="sirka clanek{% if page.siroka %} siroka{% endif %}">
+{{ content }}
+</div>{% endif %}
+</main>
+<section class="partneri"><div class="sirka"><h2>Partneři</h2><p>Děkujeme vám za podporu. Bez vás by tato akce nešla uspořádat!</p>
+<ul>{% for p in site.data.partneri %}<li><a href="{{ p.odkaz }}" target="_blank" rel="noopener"><img src="img/{{ p.logo }}" alt="{{ p.nazev }}" loading="lazy"></a></li>{% endfor %}</ul></div></section>
+<footer><div class="sirka"><p>Pořádá Petrol Machine Silesia z.s.</p><p><a href="mailto:{{ site.data.udaje.email }}">{{ site.data.udaje.email }}</a><a href="{{ site.data.udaje.youtube }}">YouTube</a><a href="{{ site.data.udaje.facebook }}">Facebook</a><a href="https://cenduroff.cz">CendurOFF</a></p></div></footer>
+<script>var m=document.querySelector('.menu');m.addEventListener('click',function(){var o=document.body.classList.toggle('otevreno');m.setAttribute('aria-expanded',o)});</script>
+</body>
+</html>

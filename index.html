@@ -1,0 +1,18 @@
+---
+uvod: true
+---
+{% assign u = site.data.udaje %}
+<section class="hero"><div class="sirka">
+<div><h1>Závod pro cestovní endura</h1>
+<p class="velky">Motosraz a závod zručnosti zaměřený na techniku, kontrolu motorky a zábavu. {{ u.misto }}.</p>
+<p class="akce"><a class="stitek tlac" href="pravidla.html">Pravidla závodu</a><strong>{{ u.termin }}</strong></p></div>
+<div class="maskot"><img src="img/maskot.webp" width="720" height="878" alt="Maskot Cendurka, jezdec v zeleném dresu na oranžovém cestovním enduru"></div>
+</div></section>
+{% if u.aktualne != "" %}<section class="aktualne"><div class="sirka"><h2>Aktuálně</h2><p>{{ u.aktualne }}</p></div></section>{% endif %}
+<section class="sirka blok"><h2>Co tě čeká</h2><div class="karty">
+<article><h3 class="stitek">Závod zručnosti</h3><p>Hrubá šotolina, tráva, písek a umělé překážky. Noha na zemi ani pád se netrestají.</p><ul><li>Dva pokusy, počítá se ten lepší</li><li>Za chybu 10 trestných sekund</li><li>Kamikaze: cena za nejlepší držkopád</li></ul></article>
+<article><h3 class="stitek">OFF vyjížďka</h3><p>Ráno si projeď offroad trasu v okolí podle GPX a odpoledne vyraz na závod zručnosti.</p><ul><li>Není vedená, jedeš svým tempem</li><li>Cíl je na srazu</li><li>Jeď jen ve směru trasy</li></ul></article>
+</div></section>
+<section class="tmavy"><div class="sirka dva"><div><h2>{{ u.program_nadpis }}</h2><dl class="program">{% for p in u.program %}<div><dt>{{ p.cas }}</dt><dd>{{ p.co }}</dd></div>{% endfor %}</dl><p>{{ u.program_poznamka }}</p></div>
+<div><img src="img/2025.webp" width="798" height="598" loading="lazy" alt="Jezdec přejíždí překážku z trámů na Cendurku 2025"><p class="maly">Cendurko 2025, foto marson.cz</p></div></div></section>
+<section class="pruh"><div class="sirka"><h2>Fotky, videa a výsledky</h2><p><a class="stitek tlac cerny" href="galerie.html">Galerie</a><a class="stitek tlac cerny" href="vysledky.html">Výsledky</a></p></div></section>

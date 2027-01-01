@@ -1,0 +1,9 @@
+title: Cendurko
+description: Motosraz a závod zručnosti pro cestovní endura. Dolní Benešov u Opavy.
+lang: cs
+exclude: [README.md, Gemfile, Gemfile.lock]
+defaults:
+  - scope: { path: "" }
+    values: { layout: stranka }
+# Dokud je web na zkusebni adrese, vyhledavace ho nemaji ukazovat. Po prepnuti domeny zmenit na false.
+zkusebni: true

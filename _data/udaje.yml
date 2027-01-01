@@ -1,0 +1,30 @@
+# Tady se mění základní údaje na webu. Text piš mezi uvozovky.
+
+rocnik: "2029"
+termin: "Termín oznámíme včas"
+misto: "Dolní Benešov u Opavy"
+
+# Zpráva na úvodní stránce. Když ji nechceš, nech prázdné uvozovky: ""
+aktualne: "Ročník 2026 jsme vynechali a další Cendurko chystáme na rok 2029. Termín oznámíme včas na YouTube a Facebooku. Díky všem, co se k nám vracíte!"
+
+# Sem vlož odkaz na přihlašovací formulář, až registrace otevřeš.
+# Dokud je prázdný, web píše, že registrace ještě není otevřená.
+registrace_odkaz: ""
+
+program_nadpis: "Program dne"
+program_poznamka: "Takhle běžel ročník 2025. Program dalšího ročníku doplníme."
+program:
+  - cas: "8:00"
+    co: "Příjezd, offroad vyjížďka, volná zábava"
+  - cas: "12:00"
+    co: "Rozprava a zahájení"
+  - cas: "12:00"
+    co: "Závod zručnosti, do 18:00"
+  - cas: "19:00"
+    co: "Vyhlášení vítězů"
+  - cas: "20:00"
+    co: "Hudba a volný program"
+
+email: "petrol.machine@gmail.com"
+youtube: "https://www.youtube.com/@PetrolMachine"
+facebook: "https://www.facebook.com/PetrolMachineSilesia/"

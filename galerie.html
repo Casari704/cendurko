@@ -1,0 +1,8 @@
+---
+title: Galerie
+popis: Fotky a videa ze všech ročníků Cendurka.
+siroka: true
+---
+{% for r in site.data.galerie %}<section class="rocnik"><h2>{{ r.rok }}</h2>{% if r.fotograf != "" %}<p>Fotograf: <a href="https://www.marson.cz/">{{ r.fotograf }}</a></p>{% endif %}
+<div class="alba">{% for a in r.alba %}<a href="{{ a.odkaz }}" target="_blank" rel="noopener"><img src="img/{{ a.obrazek }}" width="798" height="598" loading="lazy" alt=""><strong>{{ a.nazev }}</strong>{% if a.popis != "" %}<span>{{ a.popis }}</span>{% endif %}</a>{% endfor %}</div>
+<div class="videa">{% for v in r.videa %}<iframe title="Video z Cendurka {{ r.rok }}" loading="lazy" allowfullscreen src="https://www.youtube-nocookie.com/embed/{{ v }}"></iframe>{% endfor %}</div></section>{% endfor %}

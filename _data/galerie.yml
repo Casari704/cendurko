@@ -1,0 +1,20 @@
+# Galerie. Nový ročník přidej nahoru podle stejného vzoru.
+- rok: "2025"
+  fotograf: "marson.cz"
+  alba:
+    - { nazev: "Cendurko 2025", popis: "5. 7. 2025, 311 fotek", obrazek: "2025.webp", odkaz: "https://eu.zonerama.com/Casari/Album/91ebfd50-c166-4041-a112-e2e05528c028" }
+  videa: ["LTxq1Ays05Q", "Cy9Adzxy0Zw"]
+- rok: "2024"
+  fotograf: "marson.cz"
+  alba:
+    - { nazev: "Závod", popis: "13. 7. 2024, 420 fotek", obrazek: "2024.webp", odkaz: "https://eu.zonerama.com/Casari/Album/11795863" }
+    - { nazev: "První fotky", popis: "", obrazek: "2024-prvni-fotky.webp", odkaz: "https://eu.zonerama.com/Casari/Album/11754100" }
+    - { nazev: "Prohlídka trati", popis: "", obrazek: "2024-prohlidka.webp", odkaz: "https://eu.zonerama.com/Casari/Album/11795853" }
+    - { nazev: "Před zahájením", popis: "", obrazek: "2024-pred-zahajenim.webp", odkaz: "https://eu.zonerama.com/Link/Album/11795849" }
+    - { nazev: "Hasiči", popis: "", obrazek: "2024-hasici.webp", odkaz: "https://eu.zonerama.com/Casari/Album/11795892" }
+  videa: ["EZ1WpGtXRAE"]
+- rok: "2023"
+  fotograf: ""
+  alba:
+    - { nazev: "Závod", popis: "3. 6. 2023, 277 fotek", obrazek: "2023.webp", odkaz: "https://eu.zonerama.com/Casari/Album/9877356" }
+  videa: ["JaXD8YFQEAQ"]

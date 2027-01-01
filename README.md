@@ -1,0 +1,20 @@
+# Web Cendurko
+
+Web běží na GitHub Pages. Po uložení změny se sám přegeneruje, obvykle do pár minut.
+
+## Jak něco změnit
+
+1. Otevři soubor podle tabulky a klikni na tužku vpravo nahoře.
+2. Přepiš text.
+3. Klikni na **Commit changes**.
+
+| Co chceš změnit | Soubor |
+|---|---|
+| Ročník, termín, zprávu na úvodu, program, odkaz na registraci, e-mail | `_data/udaje.yml` |
+| Partnery | `_data/partneri.yml` |
+| Fotky a videa | `_data/galerie.yml` |
+| Pravidla a ceny | `pravidla.md` |
+| Registraci, OFF trasu, mapu, výsledky | `registrace.md`, `off.md`, `mapa.md`, `vysledky.md` |
+| Vzhled | `css/style.css` |
+
+Repozitář je veřejný. Nedávej sem hesla, telefony ani seznamy přihlášených.
