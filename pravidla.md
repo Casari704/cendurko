@@ -42,6 +42,6 @@ Ukázka z minulého ročníku. Ceny pro rok {{ site.data.udaje.rocnik }} doplní
 | 2. místo | Balík od MTZ Mototechnika |
 | 3. místo | Balík od MTZ Mototechnika |
 | Slosovaný šťastlivec | Enduroškola od Fly to Ride |
-| Kamikaze | Balík od MTZ za nejlepší držkopád |
+| Kamikaze | Balík od MTZ Mototechnika |
 
 A další balíčky od MTZ Mototechniky jako překvapení.
