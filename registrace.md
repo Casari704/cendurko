@@ -25,3 +25,5 @@ Nezobrazuje se ti formulář? [Otevři ho v nové kartě]({{ f }}).
 - Než se přihlásíš, přečti si [pravidla](pravidla.html).
 
 Máš dotaz? Napiš na [{{ site.data.udaje.email }}](mailto:{{ site.data.udaje.email }}).
+
+{% include seznam.html %}

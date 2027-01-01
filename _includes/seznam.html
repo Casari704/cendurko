@@ -1,0 +1,21 @@
+{% assign z = site.data.udaje.seznam_odkaz %}{% if page.zkouska and z == "" %}{% assign z = "zkouska-seznam.csv" %}{% endif %}{% if z != "" %}
+<h2 id="zavodnici">Přihlášení závodníci</h2>
+<p id="seznam-stav">Načítám seznam…</p>
+<div class="tabulka"><table id="seznam" data-zdroj="{{ z | escape }}" data-kapacita="{{ site.data.udaje.kapacita }}" hidden><thead><tr><th>Číslo</th><th>Jméno</th><th>Motocykl</th></tr></thead><tbody></tbody></table></div>
+<p>V seznamu jsou jen závodníci se zaplaceným startovným. Nový se objeví do 24 hodin od připsání platby.</p>
+<script>
+(function(){
+var t=document.getElementById('seznam'),s=document.getElementById('seznam-stav');
+function csv(x){var r=[],b=[],c='',q=false,i,z;for(i=0;i<x.length;i++){z=x[i];if(q){if(z=='"'){if(x[i+1]=='"'){c+='"';i++}else q=false}else c+=z}else if(z=='"')q=true;else if(z==','){b.push(c);c=''}else if(z=='\n'){b.push(c);r.push(b);b=[];c=''}else if(z!='\r')c+=z}if(c||b.length){b.push(c);r.push(b)}return r}
+fetch(t.dataset.zdroj).then(function(o){if(!o.ok)throw 0;return o.text()}).then(function(x){
+var r=csv(x.replace(/^\uFEFF/,'')),h=(r.shift()||[]).map(function(a){return a.trim().toLowerCase()});
+function k(n){for(var i=0;i<h.length;i++)if(h[i].indexOf(n)>-1)return i;throw 0}
+var p=[k('číslo'),k('jméno'),k('motocykl')];
+r=r.filter(function(a){return (a[p[1]]||'').trim()});
+r.forEach(function(a){var e=document.createElement('tr');p.forEach(function(i){var d=document.createElement('td');d.textContent=(a[i]||'').trim()||'–';e.appendChild(d)});t.tBodies[0].appendChild(e)});
+var m=+t.dataset.kapacita;t.hidden=!r.length;
+s.textContent=r.length?'Obsazeno '+r.length+' z '+m+' míst.'+(r.length>=m?' Závod je plný.':''):'Zatím tu nikdo není. Můžeš být první.';
+}).catch(function(){s.textContent='Seznam se teď nepodařilo načíst. Zkus to prosím později.'});
+})();
+</script>
+{% endif %}
