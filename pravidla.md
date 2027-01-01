@@ -1,6 +1,7 @@
 ---
 title: Pravidla
-popis: Pravidla a podmínky účasti na závodu zručnosti Cendurko.
+seo: Pravidla závodu zručnosti
+popis: "Pravidla závodu zručnosti Cendurko pro cestovní endura: trestné sekundy, kategorie, ceny a podmínky účasti."
 ---
 ## Závod zručnosti
 

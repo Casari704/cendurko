@@ -1,6 +1,7 @@
 ---
 title: Galerie
-popis: Fotky a videa ze všech ročníků Cendurka.
+seo: Fotky a videa
+popis: "Fotky a videa ze všech ročníků Cendurka, srazu a závodu zručnosti pro cestovní endura."
 siroka: true
 ---
 {% for r in site.data.galerie %}<section class="rocnik"><h2>{{ r.rok }}</h2>{% if r.fotograf != "" %}<p>Fotograf: <a href="https://www.marson.cz/">{{ r.fotograf }}</a></p>{% endif %}

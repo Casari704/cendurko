@@ -1,6 +1,7 @@
 ---
 title: Na místě
-popis: Kde Cendurko je, kde parkovat, stanovat a jíst.
+seo: Mapa areálu a stanování
+popis: "Kde se Cendurko koná: areál Kamenec v Dolním Benešově u Opavy. GPS, mapa, parkování, stanování, jídlo a pití."
 siroka: true
 ---
 Sraz je v Dolním Benešově u Opavy, v areálu Kamenec.

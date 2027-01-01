@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title %}{{ page.title }} | Cendurko{% else %}Cendurko, závod pro cestovní endura{% endif %}</title>
+{% assign nadpis = "Cendurko, sraz a závod pro cestovní endura" %}{% if page.title %}{% capture nadpis %}{{ page.seo | default: page.title }} | Cendurko{% endcapture %}{% endif %}<title>{{ nadpis }}</title>
 <meta name="description" content="{{ page.popis | default: site.description }}">
-<meta property="og:title" content="{{ page.title | default: 'Cendurko, závod pro cestovní endura' }}">
+<link rel="canonical" href="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cendurko">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:url" content="{{ site.url }}{{ page.url | replace: 'index.html', '' }}">
+<meta property="og:title" content="{{ nadpis }}">
 <meta property="og:description" content="{{ page.popis | default: site.description }}">
 <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/img/nahled-{{ site.data.udaje.dres }}.jpg">
 {% if site.zkusebni %}<meta name="robots" content="noindex">
@@ -16,6 +21,13 @@
 <link rel="manifest" href="ikony/{{ site.data.udaje.dres }}/web.webmanifest">
 <link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+{% if page.uvod %}{% assign u = site.data.udaje %}<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"{{ site.url }}/#web","url":"{{ site.url }}/","name":"Cendurko","inLanguage":"cs","publisher":{"@id":"{{ site.url }}/#poradatel"}},
+{"@type":"Organization","@id":"{{ site.url }}/#poradatel","name":"Petrol Machine Silesia z.s.","email":{{ u.email | jsonify }},"sameAs":[{{ u.youtube | jsonify }},{{ u.facebook | jsonify }}]}{% if u.datum != "" %},
+{"@type":"SportsEvent","name":"Cendurko {{ u.rocnik }}","description":{{ site.description | jsonify }},"startDate":"{{ u.datum }}","url":"{{ site.url }}/","image":"{{ site.url }}/img/nahled-{{ u.dres }}.jpg","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","location":{"@type":"Place","name":"Areál Kamenec","address":{"@type":"PostalAddress","addressLocality":"Dolní Benešov","addressCountry":"CZ"},"geo":{"@type":"GeoCoordinates","latitude":49.920257,"longitude":18.097102}},"organizer":{"@id":"{{ site.url }}/#poradatel"}}{% endif %}
+]}
+</script>{% endif %}
 </head>
 <body>
 <a class="preskocit" href="#obsah">Přejít na obsah</a>

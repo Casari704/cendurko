@@ -1,6 +1,7 @@
 ---
 title: OFF trasa
-popis: Offroad vyjížďka v rámci srazu Cendurko.
+seo: OFF trasa a vyjížďka
+popis: "Offroad vyjížďka pro cestovní endura na srazu Cendurko v okolí Dolního Benešova a Opavy. Trasa v GPX, jedeš svým tempem."
 ---
 Vyjížďka se jede v průběhu celého dne. Trasu si projeď, kdykoli se ti to hodí, třeba zatímco ostatní závodí.
 

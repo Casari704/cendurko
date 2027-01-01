@@ -1,6 +1,7 @@
 ---
 title: Výsledky
-popis: Výsledky všech ročníků závodu zručnosti Cendurko.
+seo: Výsledky 2023 až 2025
+popis: "Výsledky všech ročníků závodu zručnosti Cendurko: pořadí, časy a motorky jezdců."
 siroka: true
 ---
 <p class="roky">{% for r in site.data.vysledky %}<a class="stitek" href="#rok-{{ r.rok }}">{{ r.rok }}</a> {% endfor %}</p>

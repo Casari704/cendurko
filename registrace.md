@@ -1,6 +1,7 @@
 ---
 title: Registrace
-popis: Registrace na závod zručnosti Cendurko.
+seo: Registrace na závod
+popis: "Registrace na Cendurko, závod zručnosti pro cestovní endura. Kdy se otevře, kdo může jet, startovné a trika."
 ---
 {% assign f = site.data.udaje.registrace_odkaz %}{% if f != "" %}
 **Registrace je otevřená.** Vyplň přihlášku přímo tady na webu.
