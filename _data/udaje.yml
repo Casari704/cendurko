@@ -15,7 +15,7 @@ aktualne: "Ročník 2026 jsme vynechali a další Cendurko chystáme na rok 2029
 registrace_odkaz: ""
 
 program_nadpis: "Program dne"
-program_poznamka: "Takhle běžel ročník 2025. Program dalšího ročníku doplníme."
+program_poznamka: "Vyjížďka se jede v průběhu celého dne. Zatímco ostatní závodí, můžeš si projet trasu a nemusíš jen čekat."
 program:
   - cas: "8:00"
     co: "Příjezd, offroad vyjížďka, volná zábava"
