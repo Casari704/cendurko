@@ -24,7 +24,7 @@ popis: Pravidla a podmínky účasti na závodu zručnosti Cendurko.
 | Kategorie | Kdo vyhrává |
 |---|---|
 | 1. až 3. místo | Tři nejlepší časy |
-| Nejlepší žena | Nejrychlejší závodnice |
+| Nejrychlejší žena | Nejlepší čas |
 | Kamikaze | Nejlepší pád |
 | Slosovaný šťastlivec | Vylosovaný závodník, na čase nezáleží |
 
