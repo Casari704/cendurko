@@ -19,3 +19,7 @@ Web běží na GitHub Pages. Po uložení změny se sám přegeneruje, obvykle d
 | Vzhled | `css/style.css` |
 
 Repozitář je veřejný. Nedávej sem hesla, telefony ani seznamy přihlášených.
+
+## Otevření registrace
+
+V `_data/udaje.yml` změň `registrace_otevrena: "ne"` na `"ano"` a v Google formuláři zapni přijímání odpovědí. Zavírá se stejně. Náhled i při zavřené registraci je na stránce `registrace-zkouska.html`, kterou vyhledávače neukazují.

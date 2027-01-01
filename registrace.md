@@ -3,7 +3,7 @@ title: Registrace
 seo: Registrace na závod
 popis: "Registrace na Cendurko, závod zručnosti pro cestovní endura. Kdy se otevře, kdo může jet, startovné a trika."
 ---
-{% assign f = site.data.udaje.registrace_odkaz %}{% if f != "" %}
+{% assign f = site.data.udaje.registrace_odkaz %}{% if site.data.udaje.registrace_otevrena == "ano" or page.zkouska %}
 **Registrace je otevřená.** Vyplň přihlášku přímo tady na webu.
 
 {% if f contains "docs.google.com/forms" %}<iframe class="prihlaska" src="{{ f | split: "?" | first }}?embedded=true" title="Přihláška na Cendurko">Načítám přihlášku…</iframe>
