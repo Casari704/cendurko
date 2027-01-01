@@ -2,6 +2,9 @@
 
 rocnik: "2029"
 termin: "Termín oznámíme včas"
+# Barva dresu maskota na celém webu: "cerno-oranzovy" nebo "zeleny"
+dres: "cerno-oranzovy"
+
 misto: "Dolní Benešov u Opavy"
 
 # Zpráva na úvodní stránce. Když ji nechceš, nech prázdné uvozovky: ""

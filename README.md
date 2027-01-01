@@ -11,6 +11,7 @@ Web běží na GitHub Pages. Po uložení změny se sám přegeneruje, obvykle d
 | Co chceš změnit | Soubor |
 |---|---|
 | Ročník, termín, zprávu na úvodu, program, odkaz na registraci, e-mail | `_data/udaje.yml` |
+| Barvu dresu maskota (černo-oranžový nebo zelený) | `_data/udaje.yml`, řádek `dres` |
 | Partnery | `_data/partneri.yml` |
 | Fotky a videa | `_data/galerie.yml` |
 | Pravidla a ceny | `pravidla.md` |
