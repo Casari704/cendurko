@@ -22,6 +22,6 @@ Repozitář je veřejný. Nedávej sem hesla, telefony ani seznamy přihlášen�
 
 ## Otevření registrace
 
-V `_data/udaje.yml` změň `registrace_otevrena: "ne"` na `"ano"` a v Google formuláři zapni přijímání odpovědí. Zavírá se stejně. Náhled i při zavřené registraci je na stránce `registrace-zkouska.html`, kterou vyhledávače neukazují.
+V Google formuláři zapni přijímání odpovědí. Zavírá se stejně. Na webu se nic nemění, formulář je na stránce Registrace pořád a sám ukáže, že je zavřený.
 
-Seznam zaplacených závodníků se načítá z Google tabulky „02-Registrace pro WEB“ (jen číslo, jméno, motocykl). Zapíná se přes `seznam_zobrazit: "ano"`. Před otevřením smaž zkušební přihlášky. Tabulku s přihláškami nikdy nezveřejňuj, jsou v ní kontakty.
+Seznam zaplacených závodníků se načítá z Google tabulky „02-Registrace pro WEB“ (jen číslo, jméno, motocykl). Před otevřením smaž zkušební přihlášky. Tabulku s přihláškami nikdy nezveřejňuj, jsou v ní kontakty.

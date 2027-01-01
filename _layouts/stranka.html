@@ -13,14 +13,14 @@
 <meta property="og:title" content="{{ nadpis }}">
 <meta property="og:description" content="{{ page.popis | default: site.description }}">
 <meta property="og:image" content="{{ site.url }}{{ site.baseurl }}/img/nahled-{{ site.data.udaje.dres }}.jpg">
-{% if site.zkusebni or page.zkouska %}<meta name="robots" content="noindex">
+{% if site.zkusebni %}<meta name="robots" content="noindex">
 {% endif %}<meta name="theme-color" content="#111111">
 <link rel="icon" href="ikony/{{ site.data.udaje.dres }}/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="ikony/{{ site.data.udaje.dres }}/ikona-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="ikony/{{ site.data.udaje.dres }}/apple-touch-icon.png">
 <link rel="manifest" href="ikony/{{ site.data.udaje.dres }}/web.webmanifest">
 <link rel="preload" href="fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=2">
 {% if page.uvod %}{% assign u = site.data.udaje %}<script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","@id":"{{ site.url }}/#web","url":"{{ site.url }}/","name":"Cendurko","inLanguage":"cs","publisher":{"@id":"{{ site.url }}/#poradatel"}},

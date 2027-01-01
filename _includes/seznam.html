@@ -1,4 +1,4 @@
-{% assign u = site.data.udaje %}{% assign z = u.seznam_odkaz %}{% if z != "" %}{% if page.zkouska or u.seznam_zobrazit == "ano" %}
+{% assign u = site.data.udaje %}{% assign z = u.seznam_odkaz %}{% if z != "" %}
 <h2 id="zavodnici">Přihlášení závodníci</h2>
 <p id="seznam-stav">Načítám seznam…</p>
 <div class="tabulka"><table id="seznam" data-zdroj="{{ z | escape }}" data-kapacita="{{ site.data.udaje.kapacita }}" hidden><thead><tr><th>Číslo</th><th>Jméno</th><th>Motocykl</th></tr></thead><tbody></tbody></table></div>
@@ -18,4 +18,4 @@ s.textContent=r.length?'Obsazeno '+r.length+' z '+m+' míst.'+(r.length>=m?' Zá
 }).catch(function(){s.textContent='Seznam se teď nepodařilo načíst. Zkus to prosím později.'});
 })();
 </script>
-{% endif %}{% endif %}
+{% endif %}
