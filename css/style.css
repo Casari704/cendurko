@@ -73,3 +73,8 @@ footer p{margin:0;display:flex;flex-wrap:wrap;gap:4px 24px}footer a{padding:8px 
 .blok,.tmavy .sirka{padding-block:52px}.partneri ul{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:480px){body{font-size:18px}.logo .stitek{font-size:22px;padding:7px 18px}td:first-child{white-space:normal}}
+.roky .stitek{margin:0 6px 8px 0}
+.tabulka{overflow-x:auto}.vysledky{font-variant-numeric:tabular-nums}.vysledky th,.vysledky td{padding:9px 14px;white-space:nowrap}
+.vysledky .bedna td{background:#FBD9C8}.vysledky .cena{display:inline-block;background:var(--c);color:#fff;font-size:15px;font-weight:700;padding:1px 9px;margin-top:3px}
+h2[id]{scroll-margin-top:90px}
+@media(max-width:480px){.vysledky th,.vysledky td{padding:8px 9px}.vysledky .cena{white-space:normal}}

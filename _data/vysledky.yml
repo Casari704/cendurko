@@ -1,0 +1,97 @@
+# Výsledky ročníků, nejnovější první. Nový ročník přidej nahoru ve stejném tvaru. Žádné kontakty, tohle je veřejné.
+- rok: 2025
+  cisla: true
+  zavodnici:
+    - {"misto": 1, "cislo": 5, "jmeno": "Michal Kordík", "moto": "KTM 790 Adventure R", "k1": "1:40,63", "k2": "1:31,61", "nej": "1:31,61", "cena": ""}
+    - {"misto": 2, "cislo": 36, "jmeno": "Roman Bartoň", "moto": "CFMOTO 450 MT", "k1": "2:14,92", "k2": "1:35,57", "nej": "1:35,57", "cena": ""}
+    - {"misto": 3, "cislo": 16, "jmeno": "Ondřej Závada", "moto": "BMW R 1200 GS", "k1": "1:35,79", "k2": "1:53,37", "nej": "1:35,79", "cena": ""}
+    - {"misto": 4, "cislo": 35, "jmeno": "Adam Horník", "moto": "KTM 990 Adventure S", "k1": "1:44,54", "k2": "1:38,69", "nej": "1:38,69", "cena": ""}
+    - {"misto": 5, "cislo": 34, "jmeno": "Marek Grygam", "moto": "Yamaha Ténéré 700", "k1": "1:52,69", "k2": "1:39,32", "nej": "1:39,32", "cena": ""}
+    - {"misto": 6, "cislo": 15, "jmeno": "Václav Tížek", "moto": "BMW F 800 GS", "k1": "1:58,68", "k2": "1:41,58", "nej": "1:41,58", "cena": ""}
+    - {"misto": 7, "cislo": 8, "jmeno": "Jan Melichar", "moto": "Yamaha Ténéré 700", "k1": "1:43,80", "k2": "1:53,73", "nej": "1:43,80", "cena": ""}
+    - {"misto": 8, "cislo": 37, "jmeno": "Miroslav Petrík", "moto": "Yamaha Ténéré 700", "k1": "1:44,42", "k2": "2:05,69", "nej": "1:44,42", "cena": ""}
+    - {"misto": 9, "cislo": 6, "jmeno": "Marek Malíšek", "moto": "KTM 950 Adventure", "k1": "1:45,74", "k2": "2:10,37", "nej": "1:45,74", "cena": ""}
+    - {"misto": 10, "cislo": 20, "jmeno": "Dominik Dostál", "moto": "Suzuki DR 650", "k1": "1:57,97", "k2": "1:45,96", "nej": "1:45,96", "cena": ""}
+    - {"misto": 11, "cislo": 11, "jmeno": "Pavel Šmíd", "moto": "KTM 890 Adventure R", "k1": "1:51,88", "k2": "1:55,41", "nej": "1:51,88", "cena": "Kamikaze"}
+    - {"misto": 12, "cislo": 24, "jmeno": "Zbyněk Boček", "moto": "Honda XRV 750 Africa Twin", "k1": "1:55,96", "k2": "odstoupil", "nej": "1:55,96", "cena": ""}
+    - {"misto": 13, "cislo": 10, "jmeno": "Tomáš Terk", "moto": "Honda XL 750 Transalp", "k1": "2:06,09", "k2": "1:56,55", "nej": "1:56,55", "cena": ""}
+    - {"misto": 14, "cislo": 9, "jmeno": "Ondřej Suchý", "moto": "KTM 990 Adventure", "k1": "2:07,29", "k2": "1:58,24", "nej": "1:58,24", "cena": ""}
+    - {"misto": 15, "cislo": 26, "jmeno": "Martin Pelíšek", "moto": "Yamaha Ténéré 700", "k1": "2:13,51 DIS", "k2": "2:02,18", "nej": "2:02,18", "cena": ""}
+    - {"misto": 16, "cislo": 31, "jmeno": "Jakub Kunrt", "moto": "KTM 1190 R Adventure", "k1": "2:24,49", "k2": "2:03,56", "nej": "2:03,56", "cena": ""}
+    - {"misto": 17, "cislo": 17, "jmeno": "Martin Šebesta", "moto": "KTM 890", "k1": "2:06,81", "k2": "2:12,74", "nej": "2:06,81", "cena": "Enduroškola od Fly to Ride"}
+    - {"misto": 18, "cislo": 30, "jmeno": "Pavel Hlaváč", "moto": "KTM 990 Adventure", "k1": "2:06,83", "k2": "odstoupil", "nej": "2:06,83", "cena": ""}
+    - {"misto": 19, "cislo": 32, "jmeno": "Marek Hel", "moto": "KTM 1050 S Adventure", "k1": "2:19,66", "k2": "2:06,87", "nej": "2:06,87", "cena": ""}
+    - {"misto": 20, "cislo": 27, "jmeno": "Michal Chramosta", "moto": "BMW R 1150 GS", "k1": "2:32,69", "k2": "2:08,31", "nej": "2:08,31", "cena": ""}
+    - {"misto": 21, "cislo": 23, "jmeno": "Daniel Šmíd", "moto": "Yamaha TDM 850", "k1": "3:40,54", "k2": "2:08,60", "nej": "2:08,60", "cena": ""}
+    - {"misto": 22, "cislo": 33, "jmeno": "Jaroslav Trnčák", "moto": "KTM 1290 Super Adventure S", "k1": "2:13,57", "k2": "2:22,89", "nej": "2:13,57", "cena": ""}
+    - {"misto": 23, "cislo": 28, "jmeno": "Jiří Fábera", "moto": "Suzuki DR 800 S Big", "k1": "2:07,37 DIS", "k2": "2:16,39", "nej": "2:16,39", "cena": ""}
+    - {"misto": 24, "cislo": 19, "jmeno": "Adam Lacek", "moto": "KTM 990 Adventure", "k1": "2:45,94", "k2": "2:17,38", "nej": "2:17,38", "cena": ""}
+    - {"misto": 25, "cislo": 14, "jmeno": "Miroslav Bouček", "moto": "Yamaha Ténéré 700", "k1": "2:38,20", "k2": "2:19,82", "nej": "2:19,82", "cena": ""}
+    - {"misto": 26, "cislo": 7, "jmeno": "Miroslav Podolák", "moto": "Honda Africa Twin RD07", "k1": "2:39,49", "k2": "2:19,98", "nej": "2:19,98", "cena": ""}
+    - {"misto": 27, "cislo": 38, "jmeno": "David Voborník", "moto": "BMW R 80 ST", "k1": "2:35,87", "k2": "2:23,07", "nej": "2:23,07", "cena": ""}
+    - {"misto": 28, "cislo": 13, "jmeno": "Jan Šťastný", "moto": "Honda CRF 1100 L Africa Twin", "k1": "2:44,88", "k2": "2:27,50", "nej": "2:27,50", "cena": ""}
+    - {"misto": 29, "cislo": 21, "jmeno": "Zdeněk Štorch", "moto": "Yamaha Ténéré 700", "k1": "2:31,16", "k2": "odstoupil", "nej": "2:31,16", "cena": ""}
+    - {"misto": 30, "cislo": 2, "jmeno": "Petr Turek", "moto": "Honda XL 650 V Transalp", "k1": "2:46,65", "k2": "odstoupil", "nej": "2:46,65", "cena": ""}
+    - {"misto": 31, "cislo": 3, "jmeno": "Milan Srna", "moto": "Husqvarna Norden 901", "k1": "2:52,42", "k2": "odstoupil", "nej": "2:52,42", "cena": ""}
+    - {"misto": 32, "cislo": 4, "jmeno": "Tomáš Mrázek", "moto": "Honda CRF 1100 L Africa Twin", "k1": "2:55,78", "k2": "odstoupil", "nej": "2:55,78", "cena": "Kamikaze, Nejvzdálenější, 645 km"}
+    - {"misto": 33, "cislo": 22, "jmeno": "Petr Novák", "moto": "Suzuki V-Strom 650", "k1": "3:24,47", "k2": "odstoupil", "nej": "3:24,47", "cena": ""}
+    - {"misto": 34, "cislo": 25, "jmeno": "Monika Slavíková", "moto": "Husqvarna Norden 901", "k1": "4:13,01", "k2": "odstoupil", "nej": "4:13,01", "cena": "Nejlepší žena"}
+    - {"misto": "", "cislo": 1, "jmeno": "Mikuláš Košák", "moto": "Honda XL 750 Transalp", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 12, "jmeno": "Marek Dundr", "moto": "AJP PR7", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 18, "jmeno": "Michal Břežný", "moto": "Honda Africa Twin 1000", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 29, "jmeno": "Marek Vajda", "moto": "BMW F 800 GS", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+- rok: 2024
+  cisla: true
+  zavodnici:
+    - {"misto": 1, "cislo": 35, "jmeno": "Ondřej Závada", "moto": "BMW R 1200 GS", "k1": "1:58,59", "k2": "1:48,42", "nej": "1:48,42", "cena": ""}
+    - {"misto": 2, "cislo": 26, "jmeno": "Václav Tížek", "moto": "BMW F 800 GS", "k1": "2:12,66", "k2": "1:49,62", "nej": "1:49,62", "cena": ""}
+    - {"misto": 3, "cislo": 28, "jmeno": "Marek Vajda", "moto": "BMW F 800 GS", "k1": "1:56,61", "k2": "2:08,08", "nej": "1:56,61", "cena": ""}
+    - {"misto": 4, "cislo": 33, "jmeno": "Miroslav Petrík", "moto": "Yamaha Ténéré 700", "k1": "1:57,74", "k2": "odstoupil", "nej": "1:57,74", "cena": ""}
+    - {"misto": 5, "cislo": 1, "jmeno": "Marek Malíšek", "moto": "KTM 950 Adventure", "k1": "2:12,20", "k2": "2:02,46", "nej": "2:02,46", "cena": ""}
+    - {"misto": 6, "cislo": 20, "jmeno": "Jan Melichar", "moto": "Yamaha Ténéré 700", "k1": "2:12,64", "k2": "2:04,06", "nej": "2:04,06", "cena": ""}
+    - {"misto": 7, "cislo": 34, "jmeno": "Martin Šebesta", "moto": "KTM 890 Adventure", "k1": "2:26,31", "k2": "2:10,65", "nej": "2:10,65", "cena": ""}
+    - {"misto": 8, "cislo": 2, "jmeno": "Petr Dedek", "moto": "KTM 1290 Super Adventure R", "k1": "3:21,04", "k2": "2:17,15", "nej": "2:17,15", "cena": ""}
+    - {"misto": 9, "cislo": 16, "jmeno": "Ondřej Suchý", "moto": "KTM 990 Adventure R", "k1": "2:20,97", "k2": "2:46,93", "nej": "2:20,97", "cena": ""}
+    - {"misto": 10, "cislo": 31, "jmeno": "Milan Martiník", "moto": "KTM 950 Adventure", "k1": "3:02,17", "k2": "2:22,40", "nej": "2:22,40", "cena": ""}
+    - {"misto": 11, "cislo": 21, "jmeno": "Pavel Šmíd", "moto": "KTM 890 Adventure R", "k1": "2:48,69", "k2": "2:32,74", "nej": "2:32,74", "cena": ""}
+    - {"misto": 12, "cislo": 36, "jmeno": "Tomáš Terk", "moto": "Honda XL 750 Transalp", "k1": "3:16,43", "k2": "2:39,23", "nej": "2:39,23", "cena": ""}
+    - {"misto": 13, "cislo": 12, "jmeno": "Jaroslav Trnčák", "moto": "KTM 1290 Super Adventure S", "k1": "2:50,77", "k2": "2:41,08", "nej": "2:41,08", "cena": ""}
+    - {"misto": 14, "cislo": 8, "jmeno": "Tomáš Mrázek", "moto": "Honda Africa Twin", "k1": "2:48,60", "k2": "odstoupil", "nej": "2:48,60", "cena": ""}
+    - {"misto": 15, "cislo": 10, "jmeno": "Miroslav Podolák", "moto": "Honda Africa Twin RD07", "k1": "3:01,65", "k2": "2:48,85", "nej": "2:48,85", "cena": ""}
+    - {"misto": 16, "cislo": 18, "jmeno": "Martin Šimota", "moto": "KTM 990 Adventure", "k1": "3:58,70", "k2": "2:58,02", "nej": "2:58,02", "cena": ""}
+    - {"misto": 17, "cislo": 9, "jmeno": "Marcel Dankanič", "moto": "Honda Africa Twin", "k1": "3:00,59", "k2": "odstoupil", "nej": "3:00,59", "cena": ""}
+    - {"misto": 18, "cislo": 30, "jmeno": "Zdeněk Štorch", "moto": "Yamaha Ténéré 700", "k1": "3:03,69", "k2": "odstoupil", "nej": "3:03,69", "cena": ""}
+    - {"misto": 19, "cislo": 23, "jmeno": "Pavel Kolařík", "moto": "KTM 890 Adventure R", "k1": "3:09,45", "k2": "3:13,05", "nej": "3:09,45", "cena": ""}
+    - {"misto": 20, "cislo": 6, "jmeno": "Milan Srna", "moto": "Husqvarna Norden 901", "k1": "3:14,86", "k2": "odstoupil", "nej": "3:14,86", "cena": ""}
+    - {"misto": 21, "cislo": 29, "jmeno": "Robert Volek", "moto": "KTM 950 Adventure", "k1": "4:04,82", "k2": "3:15,85", "nej": "3:15,85", "cena": ""}
+    - {"misto": 22, "cislo": 32, "jmeno": "Adam Silbar", "moto": "KTM 990 Adventure", "k1": "3:19,77", "k2": "odstoupil", "nej": "3:19,77", "cena": ""}
+    - {"misto": 23, "cislo": 25, "jmeno": "Petr Turek", "moto": "Honda XL 650 V Transalp", "k1": "odstoupil", "k2": "3:37,90", "nej": "3:37,90", "cena": ""}
+    - {"misto": 24, "cislo": 22, "jmeno": "Michal Čajčík", "moto": "Kawasaki Versys 650", "k1": "4:11,11", "k2": "3:48,98", "nej": "3:48,98", "cena": ""}
+    - {"misto": 25, "cislo": 4, "jmeno": "Matěj Žlutíř", "moto": "Honda CB 500 X", "k1": "4:09,87", "k2": "4:30,83", "nej": "4:09,87", "cena": ""}
+    - {"misto": 26, "cislo": 17, "jmeno": "Miroslav Stejskal", "moto": "Honda XL 750 Transalp", "k1": "4:35,57", "k2": "5:08,47", "nej": "4:35,57", "cena": "Kamikaze"}
+    - {"misto": "", "cislo": 13, "jmeno": "Richard Vrána", "moto": "BMW R 1200 GS", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 14, "jmeno": "Sergey Korchagin", "moto": "BMW R 1200 GS", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 15, "jmeno": "Adam Lacek", "moto": "KTM 990 Adventure", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 24, "jmeno": "Lukáš Opočenský", "moto": "KTM 990 Adventure", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 27, "jmeno": "Petr Bumbálek", "moto": "BMW F 750 GS", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 3, "jmeno": "Vojta Ryšavý", "moto": "Honda Africa Twin", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 5, "jmeno": "David Ryšavý", "moto": "BMW R 100 GS", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 19, "jmeno": "Mikuláš Košák", "moto": "Honda XL 750 Transalp", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 11, "jmeno": "Milan Benda", "moto": "Yamaha Ténéré 700", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+    - {"misto": "", "cislo": 7, "jmeno": "David Tyr", "moto": "Triumph Tiger 900", "k1": "odstoupil", "k2": "odstoupil", "nej": "", "cena": ""}
+- rok: 2023
+  cisla: false
+  zavodnici:
+    - {"misto": 1, "cislo": "", "jmeno": "Tibor Kurucz", "moto": "Suzuki V-Strom 1050 XT", "k1": "1:10,14", "k2": "1:08,83", "nej": "1:08,83", "cena": ""}
+    - {"misto": 2, "cislo": "", "jmeno": "Jan Melichar", "moto": "BMW R 1200 GS Adventure", "k1": "1:17,96", "k2": "1:20,04", "nej": "1:17,96", "cena": ""}
+    - {"misto": 3, "cislo": "", "jmeno": "Vojtěch Ryšavý", "moto": "Honda Africa Twin 1100", "k1": "1:32,16", "k2": "1:21,22", "nej": "1:21,22", "cena": ""}
+    - {"misto": 4, "cislo": "", "jmeno": "Jarda Trnčák", "moto": "KTM 1290 Super Adventure S", "k1": "1:29,63", "k2": "1:23,19", "nej": "1:23,19", "cena": ""}
+    - {"misto": 5, "cislo": "", "jmeno": "Jakub Kozelek", "moto": "BMW F 650 GS", "k1": "1:41,67", "k2": "1:24,05", "nej": "1:24,05", "cena": ""}
+    - {"misto": 6, "cislo": "", "jmeno": "Vít Šild", "moto": "Yamaha Ténéré 700", "k1": "1:25,66", "k2": "1:30,94", "nej": "1:25,66", "cena": ""}
+    - {"misto": 7, "cislo": "", "jmeno": "Petr Dedek", "moto": "KTM 1290 Super Adventure R", "k1": "1:25,95", "k2": "1:26,74", "nej": "1:25,95", "cena": ""}
+    - {"misto": 8, "cislo": "", "jmeno": "Aleš Suchý", "moto": "BMW R 1200 GS", "k1": "1:26,64", "k2": "nejel", "nej": "1:26,64", "cena": ""}
+    - {"misto": 9, "cislo": "", "jmeno": "Filip Čech", "moto": "Honda CRF 300 Rally", "k1": "1:31,04", "k2": "1:31,44", "nej": "1:31,04", "cena": ""}
+    - {"misto": 10, "cislo": "", "jmeno": "Pavel Brindza", "moto": "Suzuki DL 650 / XF 650", "k1": "2:38,59", "k2": "1:41,49", "nej": "1:41,49", "cena": ""}
+    - {"misto": 11, "cislo": "", "jmeno": "Miroslav Stejskal", "moto": "Honda XL 650 V Transalp", "k1": "1:45,48", "k2": "2:43,58", "nej": "1:45,48", "cena": "Kamikaze"}
+    - {"misto": "", "cislo": "", "jmeno": "Marek Malíšek", "moto": "KTM 950 Adventure", "k1": "1:28,91", "k2": "1:08,07", "nej": "1:08,07", "cena": ""}
+    - {"misto": "", "cislo": "", "jmeno": "Tomáš Urválek", "moto": "Honda XRV 650 Africa Twin", "k1": "1:17,98", "k2": "1:10,36", "nej": "1:10,36", "cena": ""}
